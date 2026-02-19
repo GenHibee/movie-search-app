@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display:flex;
+  justify-content:center;
+  min-height:100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #e50914;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 30px auto;
+  width: 100%;
+}
+
+.search-container input {
+  padding: 12px 20px;
+  width: 400px;
+  border-radius: 25px;
+  border: 2px solid #e50914;
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-container input:focus {
+  border-color: #ff6b6b;
+}
+
+.search-container button {
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: none;
+  background-color: #e50914;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+  background-color: #ff6b6b;
+}
+
+.search-container button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+}
+
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.movie-card {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  cursor: pointer;
+  text-align: left;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  padding: 10px;
+  font-size: 0.9rem;
+}
+
+.movie-card p {
+  padding: 0 10px 10px;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.error {
+  color: #e50914;
+  margin: 20px 0;
+}
+
+.results-count {
+  color: #888;
+  margin-bottom: 20px;
+}
+
+
+.movie-detail {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.movie-detail button {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.movie-detail button:hover {
+  background: #ff6b6b;
+}
+
+.detail-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.detail-content img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-info h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #e50914;
+}
+
+.detail-info p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.plot {
+  margin-top: 20px;
+  line-height: 1.6;
+  color: #aaa !important;
+}
